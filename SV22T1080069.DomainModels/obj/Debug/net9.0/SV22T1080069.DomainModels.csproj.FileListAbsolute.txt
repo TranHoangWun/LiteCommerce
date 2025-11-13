@@ -1,0 +1,11 @@
+D:\0 - KTPM\4-N1\Web\SV22T1080069\SV22T1080069.DomainModels\bin\Debug\net9.0\SV22T1080069.DomainModels.deps.json
+D:\0 - KTPM\4-N1\Web\SV22T1080069\SV22T1080069.DomainModels\bin\Debug\net9.0\SV22T1080069.DomainModels.dll
+D:\0 - KTPM\4-N1\Web\SV22T1080069\SV22T1080069.DomainModels\bin\Debug\net9.0\SV22T1080069.DomainModels.pdb
+D:\0 - KTPM\4-N1\Web\SV22T1080069\SV22T1080069.DomainModels\obj\Debug\net9.0\SV22T1080069.DomainModels.GeneratedMSBuildEditorConfig.editorconfig
+D:\0 - KTPM\4-N1\Web\SV22T1080069\SV22T1080069.DomainModels\obj\Debug\net9.0\SV22T1080069.DomainModels.AssemblyInfoInputs.cache
+D:\0 - KTPM\4-N1\Web\SV22T1080069\SV22T1080069.DomainModels\obj\Debug\net9.0\SV22T1080069.DomainModels.AssemblyInfo.cs
+D:\0 - KTPM\4-N1\Web\SV22T1080069\SV22T1080069.DomainModels\obj\Debug\net9.0\SV22T1080069.DomainModels.csproj.CoreCompileInputs.cache
+D:\0 - KTPM\4-N1\Web\SV22T1080069\SV22T1080069.DomainModels\obj\Debug\net9.0\SV22T1080069.DomainModels.dll
+D:\0 - KTPM\4-N1\Web\SV22T1080069\SV22T1080069.DomainModels\obj\Debug\net9.0\refint\SV22T1080069.DomainModels.dll
+D:\0 - KTPM\4-N1\Web\SV22T1080069\SV22T1080069.DomainModels\obj\Debug\net9.0\SV22T1080069.DomainModels.pdb
+D:\0 - KTPM\4-N1\Web\SV22T1080069\SV22T1080069.DomainModels\obj\Debug\net9.0\ref\SV22T1080069.DomainModels.dll

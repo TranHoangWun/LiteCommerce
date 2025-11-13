@@ -1,0 +1,17 @@
+D:\0 - KTPM\4-N1\Web\SV22T1080069\SV22T1080069.BusinessLayers\bin\Debug\net9.0\SV22T1080069.BusinessLayers.deps.json
+D:\0 - KTPM\4-N1\Web\SV22T1080069\SV22T1080069.BusinessLayers\bin\Debug\net9.0\SV22T1080069.BusinessLayers.dll
+D:\0 - KTPM\4-N1\Web\SV22T1080069\SV22T1080069.BusinessLayers\bin\Debug\net9.0\SV22T1080069.BusinessLayers.pdb
+D:\0 - KTPM\4-N1\Web\SV22T1080069\SV22T1080069.BusinessLayers\bin\Debug\net9.0\SV22T1080069.DataLayers.dll
+D:\0 - KTPM\4-N1\Web\SV22T1080069\SV22T1080069.BusinessLayers\bin\Debug\net9.0\SV22T1080069.DomainModels.dll
+D:\0 - KTPM\4-N1\Web\SV22T1080069\SV22T1080069.BusinessLayers\bin\Debug\net9.0\SV22T1080069.DataLayers.pdb
+D:\0 - KTPM\4-N1\Web\SV22T1080069\SV22T1080069.BusinessLayers\bin\Debug\net9.0\SV22T1080069.DomainModels.pdb
+D:\0 - KTPM\4-N1\Web\SV22T1080069\SV22T1080069.BusinessLayers\obj\Debug\net9.0\SV22T1080069.BusinessLayers.csproj.AssemblyReference.cache
+D:\0 - KTPM\4-N1\Web\SV22T1080069\SV22T1080069.BusinessLayers\obj\Debug\net9.0\SV22T1080069.BusinessLayers.GeneratedMSBuildEditorConfig.editorconfig
+D:\0 - KTPM\4-N1\Web\SV22T1080069\SV22T1080069.BusinessLayers\obj\Debug\net9.0\SV22T1080069.BusinessLayers.AssemblyInfoInputs.cache
+D:\0 - KTPM\4-N1\Web\SV22T1080069\SV22T1080069.BusinessLayers\obj\Debug\net9.0\SV22T1080069.BusinessLayers.AssemblyInfo.cs
+D:\0 - KTPM\4-N1\Web\SV22T1080069\SV22T1080069.BusinessLayers\obj\Debug\net9.0\SV22T1080069.BusinessLayers.csproj.CoreCompileInputs.cache
+D:\0 - KTPM\4-N1\Web\SV22T1080069\SV22T1080069.BusinessLayers\obj\Debug\net9.0\SV22T108.443D6916.Up2Date
+D:\0 - KTPM\4-N1\Web\SV22T1080069\SV22T1080069.BusinessLayers\obj\Debug\net9.0\SV22T1080069.BusinessLayers.dll
+D:\0 - KTPM\4-N1\Web\SV22T1080069\SV22T1080069.BusinessLayers\obj\Debug\net9.0\refint\SV22T1080069.BusinessLayers.dll
+D:\0 - KTPM\4-N1\Web\SV22T1080069\SV22T1080069.BusinessLayers\obj\Debug\net9.0\SV22T1080069.BusinessLayers.pdb
+D:\0 - KTPM\4-N1\Web\SV22T1080069\SV22T1080069.BusinessLayers\obj\Debug\net9.0\ref\SV22T1080069.BusinessLayers.dll
